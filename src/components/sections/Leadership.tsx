@@ -33,8 +33,8 @@ export function Leadership() {
             
             <p className="text-[14px] md:text-[15px] font-medium leading-relaxed mb-5">
               <span className="font-bold text-[#3b82f6]">Noriko</span> is passionate about people finding freedom in Christ, to see 
-              "captives set free" through the Father's love, as she has found herself, the inner-healing, 
-              deliverance and restoration through God's love and the power of the Gospel. Her life was 
+              &quot;captives set free&quot; through the Father&apos;s love, as she has found herself, the inner-healing, 
+              deliverance and restoration through God&apos;s love and the power of the Gospel. Her life was 
               radically transformed through a miraculous healing from an incurable mental disorder by the 
               power of the Gospel, she has been sharing her testimony with the wider body of the Christ at 
               various christian gathering and events. She brings prophetic insight through her preaching/teaching, 
